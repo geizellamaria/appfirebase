@@ -1,0 +1,22 @@
+{
+  "clientes": [
+    {
+      "nome": "paulo",
+      "email": "joao@email.com",
+      "telefone": "123456789",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "telefone": "987654321"
+    },
+    {
+      "id": "65a7",
+      "nome": "a",
+      "email": "a",
+      "telefone": "a"
+    }
+  ]
+}
